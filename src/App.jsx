@@ -3,6 +3,7 @@ import "./App.css";
 import demoVideoRecipes from "./assets/video-recipes.mp4";
 import demoVideoBienEtre from "./assets/video-bien-etre.mp4";
 import demoVideoEcfBackend from "./assets/video-ecf-backend.mp4";
+import demoVideoStage from "./assets/video-stage.mp4";
 
 import listeRecettes from "./assets/liste-recettes.png";
 import ajoutRecette from "./assets/ajout-recette.png";
@@ -281,7 +282,19 @@ function App() {
               >
                 Voir le code
               </a>
+              <a href="/" onClick={(e) => handleDemoClick(e, "ecf")}>
+                Démo
+              </a>
             </div>
+
+            {activeVideo === "ecf" && (
+              <div className="video-container">
+                <video controls width="700">
+                  <source src={demoVideoStage} type="video/mp4" />
+                  Votre navigateur ne supporte pas la vidéo.
+                </video>
+              </div>
+            )}
           </article>
 
           <article className="project">
