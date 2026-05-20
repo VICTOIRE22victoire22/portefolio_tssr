@@ -35,7 +35,7 @@ function App() {
       <section className="hero">
         <p className="hero-tag">Portfolio développeuse web</p>
         <h1>Odile Richard</h1>
-        <h2>Développeuse Fullstack Web & Mobile</h2>
+        <h2>Développeuse fullstack web & Projet de reconversion TSSR</h2>
 
         <p className="hero-text">
           Je conçois des applications web en frontend et backend avec React,
@@ -51,17 +51,9 @@ function App() {
             GitHub
           </a>
 
-          <a
-            href="https://www.linkedin.com/in/odile-richard-526504347"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn
-          </a>
-
           <a href="mailto:leblogdeveloppeurs@gmail.com">Me contacter</a>
 
-          <a href="https://cv-one-page.netlify.app" target="_blank" rel="noreferrer">
+          <a href="https://cv-odile-richard-tssr.netlify.app/" target="_blank" rel="noreferrer">
             Télécharger mon CV
           </a>
         </div>
@@ -72,20 +64,18 @@ function App() {
 
         <p>
           Après plusieurs années d’expérience professionnelle dans l’industrie
-          et l’administratif, j’ai choisi de me reconvertir dans le
-          développement web et web mobile.
+          et l’administratif, j’ai choisi de me reconvertir dans l’informatique.
         </p>
 
         <p>
-          Je me forme aujourd’hui au métier de Conceptrice Développeuse
-          d’Applications et je développe des projets concrets en fullstack, de
-          l’interface utilisateur jusqu’au backend et à la base de données.
+          J’ai développé des compétences en développement web à travers plusieurs
+          projets concrets, du frontend jusqu’au backend et à la base de données.
         </p>
 
         <p>
-          Je recherche des opportunités me permettant de mettre en pratique mes
-          compétences techniques, de continuer à progresser et de contribuer à
-          des projets utiles et bien conçus.
+          Je souhaite aujourd’hui évoluer vers les métiers des systèmes et réseaux
+          et recherche une alternance afin de développer mes compétences dans ce
+          domaine.
         </p>
       </section>
 
@@ -456,8 +446,7 @@ function App() {
             <div>
               <h3>Le Reacteur</h3>
               <p>
-                Préparation au métier de{" "}
-                <strong>Conceptrice Développeuse d’Applications</strong>
+                Formation en conception et développement d'applications
               </p>
             </div>
           </div>
@@ -467,8 +456,7 @@ function App() {
             <div>
               <h3>Prepavenir Formation</h3>
               <p>
-                Préparation au métier de{" "}
-                <strong>Développeuse Web et Web Mobile</strong>
+                Formation en développement web et web mobile
               </p>
             </div>
           </div>
@@ -522,17 +510,6 @@ function App() {
           Email :{" "}
           <a href="mailto:leblogdeveloppeurs@gmail.com">
             leblogdeveloppeurs@gmail.com
-          </a>
-        </p>
-
-        <p>
-          LinkedIn :{" "}
-          <a
-            href="https://www.linkedin.com/in/odile-richard-526504347"
-            target="_blank"
-            rel="noreferrer"
-          >
-            linkedin.com/in/odile-richard-526504347
           </a>
         </p>
 
